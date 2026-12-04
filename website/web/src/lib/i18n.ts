@@ -1,5 +1,5 @@
 import { derived, writable } from 'svelte/store';
-import { browser } from '$app/environment';
+import { browser } from '$app/env';
 import { LOCALES, messages, type Locale } from './messages';
 
 const STORAGE_KEY = 'koalanews:locale';
