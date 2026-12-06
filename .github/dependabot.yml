@@ -11,6 +11,14 @@ updates:
     commit-message:
       prefix: "chore"
       include: "scope"
+    ignore:
+      # TypeScript 7 (native port) ist im Toolchain nicht nutzbar: svelte-check@4.7
+      # deklariert peer typescript ^5 || ^6 und crasht mit 7.0, @sveltejs/kit@3
+      # verlangt fuer TS 7 ausserdem >=7.1. npm ci bricht mit ERESOLVE ab.
+      # Ignore entfernen, sobald svelte-check eine 7.x-Peerspanne deklariert.
+      - dependency-name: typescript
+        update-types:
+          - version-update:semver-major
 
   - package-ecosystem: "docker"
     directory: "/website"
