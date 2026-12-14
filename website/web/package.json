@@ -14,7 +14,7 @@
     "@emnapi/runtime": "1.11.3",
     "@emnapi/wasi-threads": "2.3.0",
     "@sveltejs/adapter-static": "^4.0.1",
-    "@sveltejs/kit": "^3.4.1",
+    "@sveltejs/kit": "^3.5.2",
     "@sveltejs/vite-plugin-svelte": "^7.0.0",
     "@tailwindcss/vite": "^4.1.0",
     "svelte": "^5.57.1",
